@@ -1,0 +1,245 @@
+/* ==========================================================================
+   Design tokens taken from the computed styles of https://incloud-data.com/
+   (WordPress "Ark" theme + Fresh Builder)
+   ========================================================================== */
+:root {
+  --brand: #419dd7;            /* links, active menu, buttons */
+  --brand-hover: rgba(0, 188, 212, 0.7);
+  --heading: #34343c;          /* headings + footer background */
+  --text: #333333;             /* body copy */
+  --muted: #606060;            /* contact list */
+  --menu-sub: #4c4c57;
+  --light-bg: #f7f8fa;         /* "four key points" band */
+  --divider: #dbdbdb;
+  --black-soft: #141414;
+  --footer-text: #cccccc;
+
+  --font-sans: 'Roboto', Arial, sans-serif;
+  /* Droid Serif is self-hosted by `npm run fetch-assets`; Noto Serif is its successor/fallback */
+  --font-serif: 'Droid Serif', 'Noto Serif', Georgia, serif;
+
+  --header-h: 80px;
+  --header-h-shrink: 60px;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: var(--text);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-weight: 300;
+  color: var(--heading);
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+a {
+  color: var(--brand);
+  text-decoration: none;
+  transition: color 0.2s var(--ease);
+}
+
+a:hover,
+a:focus {
+  color: var(--brand);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  vertical-align: middle;
+  border: 0;
+}
+
+.img-responsive {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-light,
+.text-light h1,
+.text-light h2,
+.text-light h3 {
+  color: #fff;
+}
+
+/* ---------- Bootstrap 3 style grid (same breakpoints as the live theme) ---------- */
+.container {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+
+.container-no-padding {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+[class*='col-'] {
+  position: relative;
+  width: 100%;
+  min-height: 1px;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.col-12 {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .col-sm-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+@media (min-width: 992px) {
+  .col-md-3 {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+  .col-md-4 {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+  .col-md-5 {
+    flex: 0 0 41.6667%;
+    max-width: 41.6667%;
+  }
+  .col-md-7 {
+    flex: 0 0 58.3333%;
+    max-width: 58.3333%;
+  }
+}
+
+/* ---------- Fresh Builder layered backgrounds ---------- */
+.fg-section {
+  position: relative;
+}
+
+.fg-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.fg-bg-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.fg-bg-image {
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.fg-bg ~ * {
+  position: relative;
+  z-index: 1;
+}
+
+/* page fade-in ("animsition") */
+.page-fade-in {
+  animation: page-fade 0.8s var(--ease) both;
+}
+
+@keyframes page-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

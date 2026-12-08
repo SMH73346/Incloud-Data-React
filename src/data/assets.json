@@ -1,0 +1,244 @@
+{
+  "_comment": "Every public asset used by incloud-data.com. `npm run fetch-assets` downloads each `remote` (or `fallback`) URL to public/<local>.",
+  "assets": [
+    {
+      "key": "logo",
+      "local": "/assets/images/logos/incloud-logo3.png",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/incloud-logo3.png"
+    },
+    {
+      "key": "logoFooter",
+      "local": "/assets/images/logos/incloud-logo-Footer-2.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2019/12/incloud-logo-Footer-2.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2019/12/incloud-logo-Footer-2.png"
+    },
+    {
+      "key": "heroHome",
+      "local": "/assets/images/backgrounds/Home-page-distribution-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/Home-page-distribution-scaled.jpg"
+    },
+    {
+      "key": "heroGroup",
+      "local": "/assets/images/backgrounds/About-us-new-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/About-us-new-scaled.jpg"
+    },
+    {
+      "key": "heroServices",
+      "local": "/assets/images/backgrounds/brain-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/brain-scaled.jpg"
+    },
+    {
+      "key": "heroProducts",
+      "local": "/assets/images/backgrounds/products-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2019/12/products-scaled.jpg"
+    },
+    {
+      "key": "heroContact",
+      "local": "/assets/images/backgrounds/Contact-Us-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2019/12/Contact-Us-scaled.jpg"
+    },
+    {
+      "key": "heroPartnerPortal",
+      "local": "/assets/images/backgrounds/Partner-Portal-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/Partner-Portal-scaled.jpg"
+    },
+    {
+      "key": "slideVurella",
+      "local": "/assets/images/partners/Vurella-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/Vurella-scaled.jpg"
+    },
+    {
+      "key": "slideOthrys",
+      "local": "/assets/images/partners/Othrys-1-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/Othrys-1-scaled.jpg"
+    },
+    {
+      "key": "slideAlcatel",
+      "local": "/assets/images/partners/Alcatel-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/Alcatel-scaled.jpg"
+    },
+    {
+      "key": "slideNuvola",
+      "local": "/assets/images/partners/nuvola-2-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/nuvola-2-scaled.jpg"
+    },
+    {
+      "key": "slideGhost",
+      "local": "/assets/images/partners/Ghost-2-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/Ghost-2-scaled.jpg"
+    },
+    {
+      "key": "slideMegaCom",
+      "local": "/assets/images/partners/MegaCom-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/01/MegaCom-scaled.jpg"
+    },
+    {
+      "key": "slideKinetic",
+      "local": "/assets/images/partners/kinetic-v2-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/04/kinetic-v2-scaled.jpg"
+    },
+    {
+      "key": "slidePatriot",
+      "local": "/assets/images/partners/Patriot-v3-1-scaled.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/2020/04/Patriot-v3-1-scaled.jpg"
+    },
+    {
+      "key": "featLahore",
+      "local": "/assets/images/features/5933b5c9054879085639af262d5fec9a_Lahore-Pinned-scaled-330-219-c-100.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/freshizer/5933b5c9054879085639af262d5fec9a_Lahore-Pinned-scaled-330-219-c-100.jpg"
+    },
+    {
+      "key": "featDubai",
+      "local": "/assets/images/features/a8fb60a8c38deaec55e1f4142a513e8a_DUBAI-330-219-c-100.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/freshizer/a8fb60a8c38deaec55e1f4142a513e8a_DUBAI-330-219-c-100.jpg"
+    },
+    {
+      "key": "featMask",
+      "local": "/assets/images/features/0da65bd6aad16a9b569a71dc049ae473_MASK-330-219-c-100.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/freshizer/0da65bd6aad16a9b569a71dc049ae473_MASK-330-219-c-100.jpg"
+    },
+    {
+      "key": "featSupport",
+      "local": "/assets/images/features/fecbfbb2a2aa19c8d27668a577a59afa_support-330-219-c-100.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/freshizer/fecbfbb2a2aa19c8d27668a577a59afa_support-330-219-c-100.jpg"
+    },
+    {
+      "key": "groupVurella",
+      "local": "/assets/images/companies/0101207829aade89d03de984a2eee317_V1-1-90-90-c-90.jpg",
+      "remote": "https://incloud-data.com/wp-content/uploads/freshizer/0101207829aade89d03de984a2eee317_V1-1-90-90-c-90.jpg"
+    },
+    {
+      "key": "groupGhost",
+      "local": "/assets/images/companies/gHOST-lOGO-1.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2019/12/gHOST-lOGO-1.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2019/12/gHOST-lOGO-1.png"
+    },
+    {
+      "key": "groupGdd",
+      "local": "/assets/images/companies/GDD-logo1-copy-resized-v2.jpg",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2020/01/GDD-logo1-copy-resized-v2.jpg",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2020/01/GDD-logo1-copy-resized-v2.jpg"
+    },
+    {
+      "key": "svcBespoke",
+      "local": "/assets/images/services/VA.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2020/01/VA.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2020/01/VA.png"
+    },
+    {
+      "key": "svcSi",
+      "local": "/assets/images/services/alcatel-lucent-logo_0.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2020/01/alcatel-lucent-logo_0.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2020/01/alcatel-lucent-logo_0.png"
+    },
+    {
+      "key": "svcAdvertising",
+      "local": "/assets/images/services/Dentons_Logo_Purple_RGB_150.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2020/01/Dentons_Logo_Purple_RGB_150.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2020/01/Dentons_Logo_Purple_RGB_150.png"
+    },
+    {
+      "key": "prodRecord",
+      "local": "/assets/images/products/vRECORD-New-Resized.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2020/01/vRECORD-New-Resized.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2020/01/vRECORD-New-Resized.png"
+    },
+    {
+      "key": "prodBoard",
+      "local": "/assets/images/products/vBOARD-New-Resized.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2020/01/vBOARD-New-Resized.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2020/01/vBOARD-New-Resized.png"
+    },
+    {
+      "key": "prodAcd",
+      "local": "/assets/images/products/vACD-New-Resized.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2020/01/vACD-New-Resized.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2020/01/vACD-New-Resized.png"
+    },
+    {
+      "key": "prodSupervisor",
+      "local": "/assets/images/products/vSupervisor-Resized.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2020/01/vSupervisor-Resized.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2020/01/vSupervisor-Resized.png"
+    },
+    {
+      "key": "prodArms",
+      "local": "/assets/images/products/vARMS-New-Resized.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2020/01/vARMS-New-Resized.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2020/01/vARMS-New-Resized.png"
+    },
+    {
+      "key": "prodCam",
+      "local": "/assets/images/products/vCAM-New-Resized.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2020/01/vCAM-New-Resized.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2020/01/vCAM-New-Resized.png"
+    },
+    {
+      "key": "prodMitigate",
+      "local": "/assets/images/products/mitigateprologo.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2025/03/mitigateprologo.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2025/03/mitigateprologo.png"
+    },
+    {
+      "key": "prodElephant",
+      "local": "/assets/images/products/elephantlogo.png",
+      "remote": "https://testdev.ghost-digital.com/incloud-data/wp-content/uploads/2025/03/elephantlogo.png",
+      "fallback": "https://incloud-data.com/wp-content/uploads/2025/03/elephantlogo.png"
+    },
+    {
+      "key": "prodSps",
+      "local": "/assets/images/products/e80da33a72b0cfb581d3f02a9359410d_SPSLogo-270-c-90.png",
+      "remote": "https://incloud-data.com/wp-content/uploads/freshizer/e80da33a72b0cfb581d3f02a9359410d_SPSLogo-270-c-90.png"
+    },
+    {
+      "key": "docRECORD",
+      "local": "/Products/RECORD.pdf",
+      "remote": "https://incloud-data.com/Products/RECORD.pdf"
+    },
+    {
+      "key": "docBOARD",
+      "local": "/Products/BOARD.pdf",
+      "remote": "https://incloud-data.com/Products/BOARD.pdf"
+    },
+    {
+      "key": "docACD",
+      "local": "/Products/ACD.pdf",
+      "remote": "https://incloud-data.com/Products/ACD.pdf"
+    },
+    {
+      "key": "docSUPERVISOR",
+      "local": "/Products/SUPERVISOR.pdf",
+      "remote": "https://incloud-data.com/Products/SUPERVISOR.pdf"
+    },
+    {
+      "key": "docARMS",
+      "local": "/Products/ARMS.pdf",
+      "remote": "https://incloud-data.com/Products/ARMS.pdf"
+    },
+    {
+      "key": "docCAM",
+      "local": "/Products/CAM.pdf",
+      "remote": "https://incloud-data.com/Products/CAM.pdf"
+    },
+    {
+      "key": "docMigratePresentation",
+      "local": "/Products/Migrate-Presentation.pdf",
+      "remote": "https://incloud-data.com/Products/Migrate-Presentation.pdf"
+    }
+  ],
+  "reference": [
+    "https://incloud-data.com/wp-content/themes/ark/style.css",
+    "https://incloud-data.com/wp-content/themes/ark/assets/plugins/bootstrap/css/bootstrap.min.css",
+    "https://incloud-data.com/wp-content/plugins/fresh-framework//framework/themes/builder/metaBoxThemeBuilder/assets/freshGrid/freshGrid.css",
+    "https://incloud-data.com/wp-content/plugins/fresh-framework//framework/themes/builder/metaBoxThemeBuilder/assets/freshGrid/extern/animate.css/animate.min.css",
+    "https://incloud-data.com/wp-content/uploads/freshframework/css/colors.css",
+    "https://incloud-data.com/wp-content/plugins/fresh-framework///framework/extern/iconfonts/ff-font-awesome4/ff-font-awesome4.css",
+    "https://incloud-data.com/wp-content/plugins/fresh-framework///framework/extern/iconfonts/ff-font-et-line/ff-font-et-line.css",
+    "https://incloud-data.com/wp-content/plugins/fresh-framework///framework/extern/iconfonts/ff-font-simple-line-icons/ff-font-simple-line-icons.css",
+    "https://incloud-data.com/wp-content/themes/ark/assets/plugins/magnific-popup/magnific-popup.css",
+    "https://incloud-data.com/wp-content/themes/ark/assets/plugins/owl-carousel/assets/owl.carousel.css"
+  ],
+  "fonts": {
+    "droidSerif": "https://fonts.googleapis.com/css?family=Droid+Serif:400,400i,700,700i&subset=latin,latin-ext"
+  }
+}

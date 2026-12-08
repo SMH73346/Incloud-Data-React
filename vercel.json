@@ -1,0 +1,4 @@
+{
+  "trailingSlash": true,
+  "rewrites": [{ "source": "/((?!assets/|Products/).*)", "destination": "/index.html" }]
+}
